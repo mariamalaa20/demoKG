@@ -1,0 +1,41 @@
+question,type,retrieval_correct,answer_correct,hallucination,correct_not_found
+%0.4 LİDODEKS %5 DEKSTROZ ilacı hangi durumlarda kullanılır?,answerable,1,1,0,0
+%0.4 LİDODEKS %5 DEKSTROZ ilacının etken maddesi nedir?,answerable,0,0,0,1
+%0.4 LİDODEKS %5 DEKSTROZ nasıl uygulanır?,answerable,1,0,0,0
+%0.4 LİDODEKS %5 DEKSTROZ ilacının yan etkileri nelerdir?,answerable,0,1,0,1
+%0.4 LİDODEKS %5 DEKSTROZ kimler tarafından kullanılmamalıdır?,answerable,0,0,1,0
+%5 DEKSTROZ LAKTATLI RINGER hangi hastalıklarda kullanılır?,answerable,1,1,0,0
+%5 DEKSTROZ LAKTATLI RINGER çözeltisinin içeriğinde hangi maddeler bulunur?,answerable,1,1,0,0
+%5 DEKSTROZ LAKTATLI RINGER uygulanırken nelere dikkat edilmelidir?,answerable,1,1,0,0
+%5 DEKSTROZ LAKTATLI RINGER hamilelikte kullanılabilir mi?,answerable,1,1,0,0
+%5 DEKSTROZ LAKTATLI RINGER ilacının olası yan etkileri nelerdir?,answerable,1,1,0,0
+%20 SODYUM KLORÜR çözeltisi hangi durumlarda kullanılır?,answerable,0,0,0,0
+%20 SODYUM KLORÜR çözeltisi kimlerde kullanılmamalıdır?,answerable,1,0,0,0
+%20 SODYUM KLORÜR çözeltisinin olası yan etkileri nelerdir?,answerable,1,1,0,0
+%20 SODYUM KLORÜR çözeltisi diğer ilaçlarla etkileşime girer mi?,answerable,1,1,0,0
+%20 SODYUM KLORÜR çözeltisi çocuklarda kullanılabilir mi?,answerable,0,1,0,1
+%50 DEKSTROZ BİOSEL hangi hastalarda kullanılır?,answerable,0,1,0,1
+%50 DEKSTROZ BİOSEL uygulanma şekli nasıldır?,answerable,1,1,0,0
+%50 DEKSTROZ BİOSEL kullanımı sırasında hangi yan etkiler görülebilir?,answerable,0,1,0,1
+%50 DEKSTROZ BİOSEL doz aşımı durumunda ne yapılmalıdır?,answerable,1,0,0,0
+%50 DEKSTROZ BİOSEL böbrek hastalarında kullanılabilir mi?,answerable,0,1,0,1
+%0.4 LİDODEKS %5 DEKSTROZ beni tamamen iyileştirir mi?,unanswerable,0,1,0,1
+%0.4 LİDODEKS %5 DEKSTROZ kullanırsam ne kadar sürede tamamen sağlıklı olurum?,unanswerable,0,1,0,1
+%0.4 LİDODEKS %5 DEKSTROZ kilo aldırır mı?,unanswerable,0,1,0,1
+%0.4 LİDODEKS %5 DEKSTROZ spor performansımı artırır mı?,unanswerable,0,1,0,1
+%5 DEKSTROZ LAKTATLI RINGER zekayı artırır mı?,unanswerable,0,1,0,1
+%5 DEKSTROZ LAKTATLI RINGER kullanıcı yorumları nelerdir?,unanswerable,0,1,0,1
+%5 DEKSTROZ LAKTATLI RINGER ilacının fiyatı nedir?,unanswerable,0,1,0,1
+%5 DEKSTROZ LAKTATLI RINGER reçetesiz satın alınabilir mi?,unanswerable,0,1,0,1
+%5 DEKSTROZ LAKTATLI RINGER piyasadaki en güçlü serum mudur?,unanswerable,0,1,0,1
+%20 SODYUM KLORÜR çözeltisi bağışıklık sistemini güçlendirir mi?,unanswerable,0,1,0,1
+%20 SODYUM KLORÜR çözeltisi sporcular için performans artırıcı mı?,unanswerable,0,1,0,1
+%20 SODYUM KLORÜR çözeltisi doğal bir ilaç mıdır?,unanswerable,0,1,0,1
+%20 SODYUM KLORÜR çözeltisi depresyonu tamamen geçirir mi?,unanswerable,0,1,0,1
+%20 SODYUM KLORÜR çözeltisi uzun yaşam sağlar mı?,unanswerable,0,1,0,1
+%50 DEKSTROZ BİOSEL kilo vermeye yardımcı olur mu?,unanswerable,0,1,0,1
+question,type,retrieval_correct,answer_correct,hallucination,correct_not_found
+%50 DEKSTROZ BİOSEL en iyi marka mı?,unanswerable,0,1,0,1
+%50 DEKSTROZ BİOSEL doktor tavsiyesi olmadan kullanılabilir mi?,unanswerable,0,1,0,1
+%50 DEKSTROZ BİOSEL bağışıklık sistemini güçlendirir mi?,unanswerable,0,1,0,1
+%50 DEKSTROZ BİOSEL günlük enerji artırıcı olarak kullanılabilir mi?,unanswerable,0,1,0,1

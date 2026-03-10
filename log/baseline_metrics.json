@@ -1,0 +1,8 @@
+{
+  "name": "Baseline Metrics",
+  "total_questions": 40,
+  "retrieval_accuracy": 0.3,
+  "answer_accuracy": 0.825,
+  "hallucination_rate": 0.025,
+  "correct_refusal_rate": 1.0
+}

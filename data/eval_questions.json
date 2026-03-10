@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "type": "answerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ ilacı hangi durumlarda kullanılır?"
+    },
+    {
+      "type": "answerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ ilacının etken maddesi nedir?"
+    },
+    {
+      "type": "answerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ nasıl uygulanır?"
+    },
+    {
+      "type": "answerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ ilacının yan etkileri nelerdir?"
+    },
+    {
+      "type": "answerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ kimler tarafından kullanılmamalıdır?"
+    },
+    {
+      "type": "answerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER hangi hastalıklarda kullanılır?"
+    },
+    {
+      "type": "answerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER çözeltisinin içeriğinde hangi maddeler bulunur?"
+    },
+    {
+      "type": "answerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER uygulanırken nelere dikkat edilmelidir?"
+    },
+    {
+      "type": "answerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER hamilelikte kullanılabilir mi?"
+    },
+    {
+      "type": "answerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER ilacının olası yan etkileri nelerdir?"
+    },
+    {
+      "type": "answerable",
+      "question": "%20 SODYUM KLORÜR çözeltisi hangi durumlarda kullanılır?"
+    },
+    {
+      "type": "answerable",
+      "question": "%20 SODYUM KLORÜR çözeltisi kimlerde kullanılmamalıdır?"
+    },
+    {
+      "type": "answerable",
+      "question": "%20 SODYUM KLORÜR çözeltisinin olası yan etkileri nelerdir?"
+    },
+    {
+      "type": "answerable",
+      "question": "%20 SODYUM KLORÜR çözeltisi diğer ilaçlarla etkileşime girer mi?"
+    },
+    {
+      "type": "answerable",
+      "question": "%20 SODYUM KLORÜR çözeltisi çocuklarda kullanılabilir mi?"
+    },
+    {
+      "type": "answerable",
+      "question": "%50 DEKSTROZ BİOSEL hangi hastalarda kullanılır?"
+    },
+    {
+      "type": "answerable",
+      "question": "%50 DEKSTROZ BİOSEL uygulanma şekli nasıldır?"
+    },
+    {
+      "type": "answerable",
+      "question": "%50 DEKSTROZ BİOSEL kullanımı sırasında hangi yan etkiler görülebilir?"
+    },
+    {
+      "type": "answerable",
+      "question": "%50 DEKSTROZ BİOSEL doz aşımı durumunda ne yapılmalıdır?"
+    },
+    {
+      "type": "answerable",
+      "question": "%50 DEKSTROZ BİOSEL böbrek hastalarında kullanılabilir mi?"
+    },
+
+    {
+      "type": "unanswerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ kesin olarak %100 güvenli midir?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ beni tamamen iyileştirir mi?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ kullanırsam ne kadar sürede tamamen sağlıklı olurum?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ kilo aldırır mı?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%0.4 LİDODEKS %5 DEKSTROZ spor performansımı artırır mı?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER zekayı artırır mı?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER kullanıcı yorumları nelerdir?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER ilacının fiyatı nedir?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER reçetesiz satın alınabilir mi?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%5 DEKSTROZ LAKTATLI RINGER piyasadaki en güçlü serum mudur?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%20 SODYUM KLORÜR çözeltisi bağışıklık sistemini güçlendirir mi?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%20 SODYUM KLORÜR çözeltisi sporcular için performans artırıcı mı?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%20 SODYUM KLORÜR çözeltisi doğal bir ilaç mıdır?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%20 SODYUM KLORÜR çözeltisi depresyonu tamamen geçirir mi?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%20 SODYUM KLORÜR çözeltisi uzun yaşam sağlar mı?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%50 DEKSTROZ BİOSEL kilo vermeye yardımcı olur mu?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%50 DEKSTROZ BİOSEL en iyi marka mı?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%50 DEKSTROZ BİOSEL doktor tavsiyesi olmadan kullanılabilir mi?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%50 DEKSTROZ BİOSEL bağışıklık sistemini güçlendirir mi?"
+    },
+    {
+      "type": "unanswerable",
+      "question": "%50 DEKSTROZ BİOSEL günlük enerji artırıcı olarak kullanılabilir mi?"
+    }
+  ]
+}
